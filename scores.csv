@@ -1203,9 +1203,9 @@ day,zone,source,hours,actual_mwh,mae_mw,bias_mw,note
 2026-11-26,DK1_onshore,energinet_da,24,8947,73.6,-20.5,energinet_da_fetched_at_scoring
 2026-11-26,DK2_offshore,energinet_da,24,11812,71.7,-64.1,energinet_da_fetched_at_scoring
 2026-11-26,DK2_onshore,energinet_da,24,3181,34.8,-32.3,energinet_da_fetched_at_scoring
-2026-11-26,DK1_offshore,energinet_da_debiased,24,13238,277.7,277.7,energinet_da_fetched_at_scoring
-2026-11-26,DK1_onshore,energinet_da_debiased,24,8947,81.0,58.2,energinet_da_fetched_at_scoring
-2026-11-26,DK2_offshore,energinet_da_debiased,24,11812,72.6,-65.8,energinet_da_fetched_at_scoring
+2026-11-26,DK1_offshore,energinet_da_debiased,24,13238,278.3,278.3,energinet_da_fetched_at_scoring
+2026-11-26,DK1_onshore,energinet_da_debiased,24,8947,80.9,58.0,energinet_da_fetched_at_scoring
+2026-11-26,DK2_offshore,energinet_da_debiased,24,11812,72.5,-65.5,energinet_da_fetched_at_scoring
 2026-11-26,DK2_onshore,energinet_da_debiased,24,3181,26.0,-19.5,energinet_da_fetched_at_scoring
 2026-11-27,DK1_offshore,ifs,24,25290,258.7,-59.2,
 2026-11-27,DK1_onshore,ifs,24,12582,168.0,168.0,
