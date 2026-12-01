@@ -1,26 +1,26 @@
 # Live scoreboard
 
-Updated 2026-11-30 06:30 UTC. Error = mean absolute error in MW, summed over DK1/DK2 offshore and
+Updated 2026-12-01 00:30 UTC. Error = mean absolute error in MW, summed over DK1/DK2 offshore and
 onshore wind. Lower is better. energinet_da is Energinet's own day-ahead forecast; energinet_da_debiased scales it
 by its actual/forecast ratio over the previous 60 days, the fair bar to beat.
 
-Days scored: 31
+Days scored: 32
 
 | source | mean error, MW |
 |---|---|
-| j4catdk | 430 |
+| j4catdk | 434 |
 | aifs | 450 |
-| ifs | 473 |
-| icon | 500 |
-| icon_d2 | 508 |
-| ukmo | 515 |
-| energinet_da_debiased | 546 |
+| ifs | 477 |
+| icon | 508 |
+| icon_d2 | 521 |
+| ukmo | 525 |
 | gfs | 555 |
-| harmonie | 561 |
-| knmi | 569 |
-| energinet_da | 841 |
+| energinet_da_debiased | 556 |
+| harmonie | 569 |
+| knmi | 581 |
+| energinet_da | 870 |
 
-80% band, total Denmark: actual inside the band in 82% of 720 scored hours (target 80%), mean width 923 MW.
+80% band, total Denmark: actual inside the band in 81% of 744 scored hours (target 80%), mean width 935 MW.
 
 Per day:
 
@@ -53,7 +53,8 @@ Per day:
 | 2026-11-23 |    452 |           1024 |                     478 |   943 |        568 |    456 |       402 |   628 |       485 |    550 |    778 |
 | 2026-11-24 |    183 |            234 |                     440 |   176 |        224 |    268 |       272 |   161 |       175 |    242 |    180 |
 | 2026-11-25 |    396 |            662 |                     334 |   341 |        414 |    346 |       365 |   361 |       331 |    400 |    335 |
-| 2026-11-26 |    463 |            341 |                     458 |   636 |        455 |    471 |       471 |   370 |       454 |    485 |    273 |
+| 2026-11-26 |    463 |            341 |                     457 |   636 |        455 |    471 |       471 |   370 |       454 |    485 |    273 |
 | 2026-11-27 |    635 |            896 |                     760 |   775 |        892 |    792 |       738 |   741 |       661 |    937 |    469 |
 | 2026-11-28 |    735 |           1733 |                     703 |   602 |        690 |    801 |       636 |   642 |       609 |    853 |    590 |
 | 2026-11-29 |    632 |           1794 |                     972 |   613 |        771 |    654 |       611 |   655 |       569 |    794 |    671 |
+| 2026-11-30 |    466 |           1777 |                     872 |   572 |        835 |    778 |       897 |   606 |       556 |    953 |    838 |
