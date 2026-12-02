@@ -10258,21 +10258,21 @@
 ]
 },
 "health": {
-"generated_utc": "2026-12-02T04:18Z",
-"last_forecast_day": "2026-12-02",
-"last_forecast_issued_utc": "2026-12-01T09:30:00Z",
+"generated_utc": "2026-12-02T09:36Z",
+"last_forecast_day": "2026-12-03",
+"last_forecast_issued_utc": "2026-12-02T09:30:00Z",
 "last_scored_day": "2026-12-01",
 "publish_after": "18:05",
 "forecasts": {
-"2026-12-01": {
-"issued_utc": "2026-11-30T09:30:00Z",
-"sha256": "f00e73de52f25f187cf630982dc6be4e82a1af5d8d08565f709284716bcd93f6",
-"held": false
-},
 "2026-12-02": {
 "issued_utc": "2026-12-01T09:30:00Z",
 "sha256": "71b1c7d23100594d01eb0912177f416a57fdee6f110a9693c141ef11fc66097b",
 "held": false
+},
+"2026-12-03": {
+"issued_utc": "2026-12-02T09:30:00Z",
+"sha256": "013209f8a5b953082190ecf08853b24efd0564acc1c257975958b4ea09abe7b7",
+"held": true
 }
 }
 }
