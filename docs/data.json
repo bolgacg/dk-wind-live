@@ -10352,7 +10352,7 @@
 "2026-12-04": {
 "issued_utc": "2026-12-03T09:30:00Z",
 "sha256": "462967f004e066159a8ed2d15462291efb60dccafc8a2c0238bb2ff95cefec44",
-"held": true
+"held": false
 }
 }
 }
