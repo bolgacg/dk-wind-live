@@ -1,7 +1,7 @@
 {
-"built_utc": "2026-12-04T09:32Z",
+"built_utc": "2026-12-04T10:00Z",
 "today": "2026-12-04",
-"now_utc": "2026-12-04T09:32Z",
+"now_utc": "2026-12-04T10:00Z",
 "days": [
 {
 "day": "2026-11-27",
@@ -92,11 +92,11 @@
 "kind": "live",
 "issued_utc": "2026-12-03T09:30:00Z",
 "hours": 24,
-"hours_scored": 10,
+"hours_scored": 11,
 "complete": false,
 "err": {
-"j4catdk": 2.59,
-"energinet": 2.5
+"j4catdk": 2.57,
+"energinet": 2.49
 }
 },
 {
@@ -1180,7 +1180,7 @@
 },
 {
 "t": "2026-12-04T09",
-"a": null,
+"a": 819,
 "j": 994,
 "e": 990
 },
@@ -1621,70 +1621,70 @@
 {
 "day": "2026-10-25",
 "source": "aifs",
-"nmae": 8.817,
+"nmae": 8.693,
 "rank": 1,
 "kind": "replayed"
 },
 {
 "day": "2026-10-25",
 "source": "gfs",
-"nmae": 9.548,
+"nmae": 9.388,
 "rank": 2,
 "kind": "replayed"
 },
 {
 "day": "2026-10-25",
-"source": "ifs",
-"nmae": 10.014,
+"source": "ukmo",
+"nmae": 9.856,
 "rank": 3,
 "kind": "replayed"
 },
 {
 "day": "2026-10-25",
-"source": "ukmo",
-"nmae": 10.03,
+"source": "ifs",
+"nmae": 9.902,
 "rank": 4,
 "kind": "replayed"
 },
 {
 "day": "2026-10-25",
-"source": "icon_d2",
-"nmae": 10.459,
+"source": "knmi",
+"nmae": 10.262,
 "rank": 5,
 "kind": "replayed"
 },
 {
 "day": "2026-10-25",
-"source": "knmi",
-"nmae": 10.482,
+"source": "icon_d2",
+"nmae": 10.492,
 "rank": 6,
 "kind": "replayed"
 },
 {
 "day": "2026-10-25",
 "source": "energinet",
-"nmae": 11.671,
+"nmae": 11.543,
 "rank": 7,
 "kind": "replayed"
 },
 {
 "day": "2026-10-25",
 "source": "icon",
-"nmae": 11.855,
+"nmae": 11.655,
 "rank": 8,
 "kind": "replayed"
 },
 {
 "day": "2026-10-25",
 "source": "harmonie",
-"nmae": 12.418,
+"nmae": 12.201,
 "rank": 9,
 "kind": "replayed"
 },
 {
 "day": "2026-10-25",
 "source": "j4catdk",
-"nmae": 12.432,
+"nmae": 12.629,
 "rank": 10,
 "kind": "replayed"
 },
