@@ -9722,8 +9722,8 @@
 {
 "day": "2026-11-25",
 "source": "energinet",
-"acc": 82.27,
-"nmae": 4.08,
+"acc": 82.29,
+"nmae": 4.07,
 "rank": 4,
 "no_forecast": false
 },
@@ -10474,7 +10474,7 @@
 {
 "day": "2026-12-04",
 "source": "energinet",
-"acc": 62.38,
+"acc": 62.32,
 "nmae": 2.66,
 "rank": 8,
 "no_forecast": false
@@ -10498,7 +10498,7 @@
 ]
 },
 "health": {
-"generated_utc": "2026-12-05T10:30Z",
+"generated_utc": "2026-12-05T10:41Z",
 "last_forecast_day": "2026-12-06",
 "last_forecast_issued_utc": "2026-12-05T09:30:00Z",
 "last_scored_day": "2026-12-04",
