@@ -1,7 +1,7 @@
 {
-"built_utc": "2026-12-06T09:08Z",
+"built_utc": "2026-12-06T09:35Z",
 "today": "2026-12-06",
-"now_utc": "2026-12-06T09:08Z",
+"now_utc": "2026-12-06T09:35Z",
 "days": [
 {
 "day": "2026-11-29",
@@ -101,8 +101,8 @@
 },
 {
 "day": "2026-12-07",
-"kind": null,
-"issued_utc": null,
+"kind": "live",
+"issued_utc": "2026-12-06T09:30:00Z",
 "hours": 24,
 "hours_scored": 0,
 "complete": false,
