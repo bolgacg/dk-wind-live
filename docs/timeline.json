@@ -1,7 +1,7 @@
 {
-"built_utc": "2026-12-09T02:10Z",
+"built_utc": "2026-12-09T03:08Z",
 "today": "2026-12-09",
-"now_utc": "2026-12-09T02:10Z",
+"now_utc": "2026-12-09T03:08Z",
 "days": [
 {
 "day": "2026-12-02",
@@ -92,11 +92,11 @@
 "kind": "live",
 "issued_utc": "2026-12-08T09:30:00Z",
 "hours": 24,
-"hours_scored": 3,
+"hours_scored": 4,
 "complete": false,
 "err": {
-"j4catdk": 2.59,
-"energinet": 4.19
+"j4catdk": 2.13,
+"energinet": 3.86
 }
 },
 {
@@ -1138,7 +1138,7 @@
 },
 {
 "t": "2026-12-09T02",
-"a": null,
+"a": 1913,
 "j": 1966,
 "e": 2121
 },
