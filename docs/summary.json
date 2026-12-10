@@ -36,7 +36,7 @@
 "note": "nMAE = mean absolute error of each area's hourly total as % of installed capacity"
 },
 "health": {
-"generated_utc": "2026-12-10T10:30Z",
+"generated_utc": "2026-12-10T11:09Z",
 "last_forecast_day": "2026-12-11",
 "last_forecast_issued_utc": "2026-12-10T09:30:00Z",
 "last_scored_day": "2026-12-09",
@@ -114,7 +114,7 @@
 "nmae_DK2": 6.72,
 "skill_ifs": -18.82,
 "skill_energinet": 0.0,
-"imb_eur_mwh": 2.37,
+"imb_eur_mwh": 2.38,
 "wins": 2
 },
 "ifs": {
@@ -124,86 +124,86 @@
 "nmae_DK2": 6.72,
 "skill_ifs": 0.0,
 "skill_energinet": 15.84,
-"imb_eur_mwh": 1.08,
+"imb_eur_mwh": 1.09,
 "wins": 4
 }
 },
 "today": {
-"built_utc": "2026-12-10T10:08Z",
+"built_utc": "2026-12-10T11:08Z",
 "line_name": "J4catDK (my own model)",
 "day": "2026-12-10",
-"hours_measured": 11,
+"hours_measured": 12,
 "hours_total": 24,
-"through_utc": "2026-12-10T10:00Z",
+"through_utc": "2026-12-10T11:00Z",
 "ranking": [
 {
 "source": "knmi",
 "name": "KNMI HARMONIE",
-"nmae": 6.63,
-"acc": 87.01,
+"nmae": 6.46,
+"acc": 86.56,
 "rank": 1
 },
 {
 "source": "harmonie",
 "name": "DMI HARMONIE",
-"nmae": 6.77,
-"acc": 87.1,
+"nmae": 6.53,
+"acc": 86.77,
 "rank": 2
 },
 {
 "source": "aifs",
 "name": "ECMWF AIFS (AI)",
-"nmae": 6.9,
-"acc": 88.44,
+"nmae": 6.72,
+"acc": 87.98,
 "rank": 3
 },
 {
 "source": "j4catdk",
 "name": "J4catDK (my own model)",
-"nmae": 8.29,
-"acc": 85.2,
+"nmae": 8.15,
+"acc": 84.52,
 "rank": 4
-},
-{
-"source": "energinet",
-"name": "Energinet (bias-corrected)",
-"nmae": 8.83,
-"acc": 79.05,
-"rank": 5
 },
 {
 "source": "ifs",
 "name": "ECMWF IFS",
-"nmae": 9.07,
-"acc": 84.3,
+"nmae": 8.96,
+"acc": 83.47,
+"rank": 5
+},
+{
+"source": "energinet",
+"name": "Energinet (bias-corrected)",
+"nmae": 9.55,
+"acc": 76.97,
 "rank": 6
 },
 {
 "source": "ukmo",
 "name": "UK Met Office",
-"nmae": 10.71,
-"acc": 82.57,
+"nmae": 10.82,
+"acc": 81.19,
 "rank": 7
 },
 {
 "source": "icon_d2",
 "name": "DWD ICON-D2",
-"nmae": 13.6,
-"acc": 77.43,
+"nmae": 13.91,
+"acc": 75.39,
 "rank": 8
 },
 {
 "source": "icon",
 "name": "DWD ICON-EU",
-"nmae": 14.5,
-"acc": 75.96,
+"nmae": 14.49,
+"acc": 74.36,
 "rank": 9
 },
 {
 "source": "gfs",
 "name": "NOAA GFS",
-"nmae": 15.4,
-"acc": 73.89,
+"nmae": 15.54,
+"acc": 71.94,
 "rank": 10
 }
 ],
@@ -290,7 +290,7 @@
 "p": 1371,
 "lo": 993,
 "hi": 1960,
-"a": null
+"a": 889
 },
 {
 "t": "2026-12-10T11",
