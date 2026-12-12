@@ -1,79 +1,79 @@
 {
-"built_utc": "2026-12-12T00:08Z",
+"built_utc": "2026-12-12T01:08Z",
 "line_name": "J4catDK (my own model)",
 "day": "2026-12-12",
-"hours_measured": 1,
+"hours_measured": 2,
 "hours_total": 24,
-"through_utc": "2026-12-12T00:00Z",
+"through_utc": "2026-12-12T01:00Z",
 "ranking": [
-{
-"source": "ifs",
-"name": "ECMWF IFS",
-"nmae": 1.04,
-"acc": 87.63,
-"rank": 1
-},
 {
 "source": "j4catdk",
 "name": "J4catDK (my own model)",
-"nmae": 1.38,
-"acc": 94.93,
-"rank": 2
-},
-{
-"source": "aifs",
-"name": "ECMWF AIFS (AI)",
-"nmae": 1.77,
-"acc": 91.96,
-"rank": 3
-},
-{
-"source": "ukmo",
-"name": "UK Met Office",
-"nmae": 2.77,
-"acc": 89.8,
-"rank": 4
-},
-{
-"source": "icon_d2",
-"name": "DWD ICON-D2",
-"nmae": 3.36,
-"acc": 87.32,
-"rank": 5
-},
-{
-"source": "icon",
-"name": "DWD ICON-EU",
-"nmae": 3.8,
-"acc": 83.59,
-"rank": 6
+"nmae": 3.48,
+"acc": 88.05,
+"rank": 1
 },
 {
 "source": "energinet",
 "name": "Energinet (bias-corrected)",
-"nmae": 3.92,
-"acc": 82.96,
-"rank": 7
+"nmae": 3.79,
+"acc": 84.71,
+"rank": 2
 },
 {
-"source": "knmi",
-"name": "KNMI HARMONIE",
-"nmae": 5.39,
-"acc": 80.15,
-"rank": 8
+"source": "ukmo",
+"name": "UK Met Office",
+"nmae": 4.07,
+"acc": 85.31,
+"rank": 3
+},
+{
+"source": "ifs",
+"name": "ECMWF IFS",
+"nmae": 4.15,
+"acc": 80.67,
+"rank": 4
+},
+{
+"source": "aifs",
+"name": "ECMWF AIFS (AI)",
+"nmae": 4.36,
+"acc": 84.39,
+"rank": 5
 },
 {
 "source": "gfs",
 "name": "NOAA GFS",
-"nmae": 5.42,
-"acc": 80.02,
-"rank": 9
+"nmae": 4.37,
+"acc": 85.13,
+"rank": 6
+},
+{
+"source": "icon_d2",
+"name": "DWD ICON-D2",
+"nmae": 4.81,
+"acc": 83.2,
+"rank": 7
+},
+{
+"source": "icon",
+"name": "DWD ICON-EU",
+"nmae": 5.73,
+"acc": 79.37,
+"rank": 8
 },
 {
 "source": "harmonie",
 "name": "DMI HARMONIE",
-"nmae": 6.72,
-"acc": 75.22,
+"nmae": 6.47,
+"acc": 77.92,
+"rank": 9
+},
+{
+"source": "knmi",
+"name": "KNMI HARMONIE",
+"nmae": 6.89,
+"acc": 76.55,
 "rank": 10
 }
 ],
@@ -90,7 +90,7 @@
 "p": 1882,
 "lo": 1552,
 "hi": 2117,
-"a": null
+"a": 2287
 },
 {
 "t": "2026-12-12T01",
