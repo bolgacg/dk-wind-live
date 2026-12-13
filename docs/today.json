@@ -1,79 +1,79 @@
 {
-"built_utc": "2026-12-13T02:08Z",
+"built_utc": "2026-12-13T08:08Z",
 "line_name": "J4catDK (my own model)",
 "day": "2026-12-13",
-"hours_measured": 3,
+"hours_measured": 9,
 "hours_total": 24,
-"through_utc": "2026-12-13T02:00Z",
+"through_utc": "2026-12-13T08:00Z",
 "ranking": [
 {
 "source": "icon",
 "name": "DWD ICON-EU",
-"nmae": 0.8,
-"acc": 78.17,
+"nmae": 2.04,
+"acc": 81.38,
 "rank": 1
 },
 {
 "source": "ukmo",
 "name": "UK Met Office",
-"nmae": 1.8,
-"acc": 75.32,
+"nmae": 2.39,
+"acc": 81.42,
 "rank": 2
 },
 {
 "source": "icon_d2",
 "name": "DWD ICON-D2",
-"nmae": 2.54,
-"acc": 80.08,
+"nmae": 2.73,
+"acc": 85.87,
 "rank": 3
 },
 {
 "source": "j4catdk",
 "name": "J4catDK (my own model)",
-"nmae": 4.84,
-"acc": 87.08,
+"nmae": 3.46,
+"acc": 88.35,
 "rank": 4
 },
 {
-"source": "harmonie",
-"name": "DMI HARMONIE",
-"nmae": 7.69,
-"acc": 77.92,
+"source": "ifs",
+"name": "ECMWF IFS",
+"nmae": 6.24,
+"acc": 82.48,
 "rank": 5
 },
 {
 "source": "aifs",
 "name": "ECMWF AIFS (AI)",
-"nmae": 8.2,
-"acc": 78.21,
+"nmae": 6.69,
+"acc": 83.22,
 "rank": 6
 },
 {
 "source": "knmi",
 "name": "KNMI HARMONIE",
-"nmae": 8.41,
-"acc": 77.55,
+"nmae": 7.4,
+"acc": 83.09,
 "rank": 7
 },
 {
-"source": "ifs",
-"name": "ECMWF IFS",
-"nmae": 10.86,
-"acc": 71.04,
+"source": "harmonie",
+"name": "DMI HARMONIE",
+"nmae": 7.77,
+"acc": 81.95,
 "rank": 8
-},
-{
-"source": "energinet",
-"name": "Energinet (bias-corrected)",
-"nmae": 12.88,
-"acc": 65.79,
-"rank": 9
 },
 {
 "source": "gfs",
 "name": "NOAA GFS",
-"nmae": 13.47,
-"acc": 63.84,
+"nmae": 10.19,
+"acc": 76.76,
+"rank": 9
+},
+{
+"source": "energinet",
+"name": "Energinet (bias-corrected)",
+"nmae": 11.24,
+"acc": 74.04,
 "rank": 10
 }
 ],
@@ -104,42 +104,42 @@
 "p": 2613,
 "lo": 2121,
 "hi": 3161,
-"a": null
+"a": 3043
 },
 {
 "t": "2026-12-13T03",
 "p": 2859,
 "lo": 2295,
 "hi": 3372,
-"a": null
+"a": 3240
 },
 {
 "t": "2026-12-13T04",
 "p": 3183,
 "lo": 2591,
 "hi": 3774,
-"a": null
+"a": 3388
 },
 {
 "t": "2026-12-13T05",
 "p": 3478,
 "lo": 2947,
 "hi": 4106,
-"a": null
+"a": 3491
 },
 {
 "t": "2026-12-13T06",
 "p": 3639,
 "lo": 3089,
 "hi": 4350,
-"a": null
+"a": 3729
 },
 {
 "t": "2026-12-13T07",
 "p": 3780,
 "lo": 3115,
 "hi": 4462,
-"a": null
+"a": 3816
 },
 {
 "t": "2026-12-13T08",
