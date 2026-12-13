@@ -7604,7 +7604,7 @@
 "nmae": 6.74,
 "nmae_DK1": 6.71,
 "nmae_DK2": 6.85,
-"skill_ifs": -19.57,
+"skill_ifs": -19.58,
 "skill_energinet": 0.0,
 "imb_eur_mwh": 2.56,
 "days": 44,
@@ -10474,7 +10474,7 @@
 {
 "day": "2026-12-04",
 "source": "energinet",
-"acc": 62.38,
+"acc": 62.32,
 "nmae": 2.66,
 "rank": 8,
 "no_forecast": false
@@ -11138,7 +11138,7 @@
 ]
 },
 "health": {
-"generated_utc": "2026-12-13T10:30Z",
+"generated_utc": "2026-12-13T11:31Z",
 "last_forecast_day": "2026-12-14",
 "last_forecast_issued_utc": "2026-12-13T09:30:00Z",
 "last_scored_day": "2026-12-12",
