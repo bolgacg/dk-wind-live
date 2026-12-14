@@ -1,79 +1,79 @@
 {
-"built_utc": "2026-12-14T02:08Z",
+"built_utc": "2026-12-14T06:08Z",
 "line_name": "J4catDK (my own model)",
 "day": "2026-12-14",
-"hours_measured": 3,
+"hours_measured": 7,
 "hours_total": 24,
-"through_utc": "2026-12-14T02:00Z",
+"through_utc": "2026-12-14T06:00Z",
 "ranking": [
 {
 "source": "icon_d2",
 "name": "DWD ICON-D2",
-"nmae": 1.71,
-"acc": 85.1,
+"nmae": 1.49,
+"acc": 83.6,
 "rank": 1
-},
-{
-"source": "energinet",
-"name": "Energinet (bias-corrected)",
-"nmae": 3.09,
-"acc": 72.74,
-"rank": 2
 },
 {
 "source": "icon",
 "name": "DWD ICON-EU",
-"nmae": 4.53,
-"acc": 61.67,
-"rank": 3
+"nmae": 3.82,
+"acc": 73.37,
+"rank": 2
 },
 {
 "source": "harmonie",
 "name": "DMI HARMONIE",
-"nmae": 4.84,
-"acc": 59.11,
-"rank": 4
-},
-{
-"source": "j4catdk",
-"name": "J4catDK (my own model)",
-"nmae": 5.12,
-"acc": 56.74,
-"rank": 5
+"nmae": 4.29,
+"acc": 69.99,
+"rank": 3
 },
 {
 "source": "knmi",
 "name": "KNMI HARMONIE",
-"nmae": 5.38,
-"acc": 54.55,
+"nmae": 4.74,
+"acc": 66.1,
+"rank": 4
+},
+{
+"source": "energinet",
+"name": "Energinet (bias-corrected)",
+"nmae": 5.02,
+"acc": 65.21,
+"rank": 5
+},
+{
+"source": "j4catdk",
+"name": "J4catDK (my own model)",
+"nmae": 5.36,
+"acc": 62.61,
 "rank": 6
-},
-{
-"source": "aifs",
-"name": "ECMWF AIFS (AI)",
-"nmae": 5.78,
-"acc": 50.33,
-"rank": 7
-},
-{
-"source": "gfs",
-"name": "NOAA GFS",
-"nmae": 7.79,
-"acc": 33.67,
-"rank": 8
 },
 {
 "source": "ukmo",
 "name": "UK Met Office",
-"nmae": 7.9,
-"acc": 32.66,
-"rank": 9
+"nmae": 5.61,
+"acc": 60.37,
+"rank": 7
+},
+{
+"source": "aifs",
+"name": "ECMWF AIFS (AI)",
+"nmae": 7.64,
+"acc": 46.42,
+"rank": 8
 },
 {
 "source": "ifs",
 "name": "ECMWF IFS",
-"nmae": 8.33,
-"acc": 29.11,
+"nmae": 8.34,
+"acc": 42.7,
+"rank": 9
+},
+{
+"source": "gfs",
+"name": "NOAA GFS",
+"nmae": 9.12,
+"acc": 36.71,
 "rank": 10
 }
 ],
@@ -104,28 +104,28 @@
 "p": 741,
 "lo": 480,
 "hi": 1058,
-"a": null
+"a": 1204
 },
 {
 "t": "2026-12-14T03",
 "p": 817,
 "lo": 558,
 "hi": 1204,
-"a": null
+"a": 1251
 },
 {
 "t": "2026-12-14T04",
 "p": 879,
 "lo": 599,
 "hi": 1239,
-"a": null
+"a": 1297
 },
 {
 "t": "2026-12-14T05",
 "p": 851,
 "lo": 626,
 "hi": 1087,
-"a": null
+"a": 1090
 },
 {
 "t": "2026-12-14T06",
