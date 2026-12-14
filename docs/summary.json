@@ -129,81 +129,81 @@
 }
 },
 "today": {
-"built_utc": "2026-12-14T16:08Z",
+"built_utc": "2026-12-14T17:08Z",
 "line_name": "J4catDK (my own model)",
 "day": "2026-12-14",
-"hours_measured": 17,
+"hours_measured": 18,
 "hours_total": 24,
-"through_utc": "2026-12-14T16:00Z",
+"through_utc": "2026-12-14T17:00Z",
 "ranking": [
 {
 "source": "icon_d2",
 "name": "DWD ICON-D2",
-"nmae": 2.58,
-"acc": 81.26,
+"nmae": 2.49,
+"acc": 82.89,
 "rank": 1
 },
 {
 "source": "j4catdk",
 "name": "J4catDK (my own model)",
-"nmae": 4.7,
-"acc": 72.7,
+"nmae": 4.76,
+"acc": 74.24,
 "rank": 2
 },
 {
 "source": "icon",
 "name": "DWD ICON-EU",
-"nmae": 4.76,
-"acc": 72.11,
+"nmae": 4.81,
+"acc": 73.76,
 "rank": 3
 },
 {
 "source": "aifs",
 "name": "ECMWF AIFS (AI)",
-"nmae": 5.11,
-"acc": 69.9,
+"nmae": 5.3,
+"acc": 70.99,
 "rank": 4
 },
 {
 "source": "ukmo",
 "name": "UK Met Office",
-"nmae": 5.6,
-"acc": 64.87,
+"nmae": 5.53,
+"acc": 67.74,
 "rank": 5
 },
 {
 "source": "energinet",
 "name": "Energinet (bias-corrected)",
-"nmae": 5.85,
-"acc": 67.02,
+"nmae": 5.91,
+"acc": 68.91,
 "rank": 6
 },
 {
 "source": "harmonie",
 "name": "DMI HARMONIE",
-"nmae": 8.79,
-"acc": 49.6,
+"nmae": 8.91,
+"acc": 52.3,
 "rank": 7
 },
 {
 "source": "knmi",
 "name": "KNMI HARMONIE",
-"nmae": 8.93,
-"acc": 49.34,
+"nmae": 8.92,
+"acc": 52.79,
 "rank": 8
 },
 {
 "source": "ifs",
 "name": "ECMWF IFS",
-"nmae": 9.13,
-"acc": 48.28,
+"nmae": 9.31,
+"acc": 50.69,
 "rank": 9
 },
 {
 "source": "gfs",
 "name": "NOAA GFS",
-"nmae": 10.41,
-"acc": 40.94,
+"nmae": 10.86,
+"acc": 42.61,
 "rank": 10
 }
 ],
@@ -332,7 +332,7 @@
 "p": 2566,
 "lo": 1891,
 "hi": 3297,
-"a": null
+"a": 2989
 },
 {
 "t": "2026-12-14T17",
