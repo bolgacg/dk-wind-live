@@ -7522,7 +7522,7 @@
 "nmae_DK2": 6.15,
 "skill_ifs": 3.45,
 "skill_energinet": 18.37,
-"imb_eur_mwh": 1.96,
+"imb_eur_mwh": 1.95,
 "days": 45,
 "wins": 16,
 "top3": 32
@@ -7536,7 +7536,7 @@
 "nmae_DK2": 6.57,
 "skill_ifs": 0.0,
 "skill_energinet": 15.47,
-"imb_eur_mwh": 1.47,
+"imb_eur_mwh": 1.46,
 "days": 46,
 "wins": 4,
 "top3": 19
@@ -7550,7 +7550,7 @@
 "nmae_DK2": 6.21,
 "skill_ifs": -1.02,
 "skill_energinet": 14.61,
-"imb_eur_mwh": 1.19,
+"imb_eur_mwh": 1.18,
 "days": 46,
 "wins": 7,
 "top3": 16
@@ -7577,7 +7577,7 @@
 "nmae_DK1": 6.02,
 "nmae_DK2": 7.91,
 "skill_ifs": -13.07,
-"skill_energinet": 4.43,
+"skill_energinet": 4.42,
 "imb_eur_mwh": 1.35,
 "days": 46,
 "wins": 0,
@@ -7591,8 +7591,8 @@
 "nmae_DK1": 6.39,
 "nmae_DK2": 7.87,
 "skill_ifs": -18.0,
-"skill_energinet": 0.26,
-"imb_eur_mwh": 2.51,
+"skill_energinet": 0.25,
+"imb_eur_mwh": 2.49,
 "days": 46,
 "wins": 0,
 "top3": 10
@@ -7604,9 +7604,9 @@
 "nmae": 6.72,
 "nmae_DK1": 6.74,
 "nmae_DK2": 6.67,
-"skill_ifs": -18.31,
+"skill_ifs": -18.3,
 "skill_energinet": 0.0,
-"imb_eur_mwh": 2.65,
+"imb_eur_mwh": 2.64,
 "days": 46,
 "wins": 2,
 "top3": 10
@@ -7634,7 +7634,7 @@
 "nmae_DK2": 7.92,
 "skill_ifs": -18.12,
 "skill_energinet": 0.13,
-"imb_eur_mwh": 2.02,
+"imb_eur_mwh": 2.01,
 "days": 45,
 "wins": 2,
 "top3": 5
@@ -7647,8 +7647,8 @@
 "nmae_DK1": 6.85,
 "nmae_DK2": 7.55,
 "skill_ifs": -21.87,
-"skill_energinet": -3.03,
-"imb_eur_mwh": 4.16,
+"skill_energinet": -3.04,
+"imb_eur_mwh": 4.14,
 "days": 45,
 "wins": 4,
 "top3": 13
@@ -8922,7 +8922,7 @@
 {
 "day": "2026-11-15",
 "source": "energinet",
-"acc": 85.27,
+"acc": 85.25,
 "nmae": 6.38,
 "rank": 4,
 "no_forecast": false
@@ -10850,8 +10850,8 @@
 {
 "day": "2026-12-09",
 "source": "energinet",
-"acc": 80.27,
-"nmae": 7.9,
+"acc": 80.29,
+"nmae": 7.89,
 "rank": 5,
 "no_forecast": false
 },
@@ -11298,7 +11298,7 @@
 ]
 },
 "health": {
-"generated_utc": "2026-12-15T10:30Z",
+"generated_utc": "2026-12-15T11:46Z",
 "last_forecast_day": "2026-12-16",
 "last_forecast_issued_utc": "2026-12-15T09:30:00Z",
 "last_scored_day": "2026-12-14",
