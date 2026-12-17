@@ -36,7 +36,7 @@
 "note": "nMAE = mean absolute error of each area's hourly total as % of installed capacity"
 },
 "health": {
-"generated_utc": "2026-12-17T09:37Z",
+"generated_utc": "2026-12-17T10:00Z",
 "last_forecast_day": "2026-12-18",
 "last_forecast_issued_utc": "2026-12-17T09:30:00Z",
 "last_scored_day": "2026-12-16",
@@ -129,81 +129,81 @@
 }
 },
 "today": {
-"built_utc": "2026-12-17T09:08Z",
+"built_utc": "2026-12-17T10:08Z",
 "line_name": "J4catDK (my own model)",
 "day": "2026-12-17",
-"hours_measured": 10,
+"hours_measured": 11,
 "hours_total": 24,
-"through_utc": "2026-12-17T09:00Z",
+"through_utc": "2026-12-17T10:00Z",
 "ranking": [
 {
 "source": "aifs",
 "name": "ECMWF AIFS (AI)",
-"nmae": 5.64,
-"acc": 78.17,
+"nmae": 6.89,
+"acc": 74.68,
 "rank": 1
 },
 {
 "source": "gfs",
 "name": "NOAA GFS",
-"nmae": 6.94,
-"acc": 75.7,
+"nmae": 7.79,
+"acc": 73.36,
 "rank": 2
 },
 {
 "source": "j4catdk",
 "name": "J4catDK (my own model)",
-"nmae": 6.96,
-"acc": 74.66,
+"nmae": 7.83,
+"acc": 72.24,
 "rank": 3
 },
 {
 "source": "icon_d2",
 "name": "DWD ICON-D2",
-"nmae": 7.65,
-"acc": 74.52,
+"nmae": 8.21,
+"acc": 73.01,
 "rank": 4
-},
-{
-"source": "knmi",
-"name": "KNMI HARMONIE",
-"nmae": 8.58,
-"acc": 68.18,
-"rank": 5
-},
-{
-"source": "harmonie",
-"name": "DMI HARMONIE",
-"nmae": 8.6,
-"acc": 67.61,
-"rank": 6
 },
 {
 "source": "ifs",
 "name": "ECMWF IFS",
-"nmae": 8.7,
-"acc": 71.26,
+"nmae": 9.17,
+"acc": 69.95,
+"rank": 5
+},
+{
+"source": "knmi",
+"name": "KNMI HARMONIE",
+"nmae": 9.21,
+"acc": 66.8,
+"rank": 6
+},
+{
+"source": "harmonie",
+"name": "DMI HARMONIE",
+"nmae": 9.33,
+"acc": 65.96,
 "rank": 7
 },
 {
 "source": "icon",
 "name": "DWD ICON-EU",
-"nmae": 9.47,
-"acc": 68.41,
+"nmae": 9.79,
+"acc": 67.54,
 "rank": 8
-},
-{
-"source": "ukmo",
-"name": "UK Met Office",
-"nmae": 11.22,
-"acc": 61.55,
-"rank": 9
 },
 {
 "source": "energinet",
 "name": "Energinet (bias-corrected)",
-"nmae": 11.8,
-"acc": 61.98,
+"nmae": 12.03,
+"acc": 61.53,
+"rank": 9
+},
+{
+"source": "ukmo",
+"name": "UK Met Office",
+"nmae": 12.32,
+"acc": 58.56,
 "rank": 10
 }
 ],
@@ -283,7 +283,7 @@
 "p": 1418,
 "lo": 1141,
 "hi": 1734,
-"a": null
+"a": 2451
 },
 {
 "t": "2026-12-17T10",
