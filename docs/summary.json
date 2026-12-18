@@ -36,10 +36,10 @@
 "note": "nMAE = mean absolute error of each area's hourly total as % of installed capacity"
 },
 "health": {
-"generated_utc": "2026-12-17T12:03Z",
+"generated_utc": "2026-12-18T06:11Z",
 "last_forecast_day": "2026-12-18",
 "last_forecast_issued_utc": "2026-12-17T09:30:00Z",
-"last_scored_day": "2026-12-16",
+"last_scored_day": "2026-12-17",
 "publish_after": "18:05",
 "forecasts": {
 "2026-12-17": {
@@ -93,38 +93,38 @@
 },
 "live": {
 "from": "2026-10-30",
-"to": "2026-12-16",
-"days": 48,
+"to": "2026-12-17",
+"days": 49,
 "sources": 10,
 "rank_j4catdk": 1,
 "j4catdk": {
 "name": "J4catDK (my own model)",
-"nmae": 5.53,
-"nmae_DK1": 5.37,
-"nmae_DK2": 6.12,
-"skill_ifs": 5.0,
-"skill_energinet": 20.3,
-"imb_eur_mwh": 2.0,
+"nmae": 5.7,
+"nmae_DK1": 5.57,
+"nmae_DK2": 6.19,
+"skill_ifs": 4.33,
+"skill_energinet": 19.37,
+"imb_eur_mwh": 2.06,
 "wins": 18
 },
 "energinet": {
 "name": "Energinet (bias-corrected)",
-"nmae": 6.87,
-"nmae_DK1": 6.84,
-"nmae_DK2": 6.98,
-"skill_ifs": -19.22,
+"nmae": 7.0,
+"nmae_DK1": 6.97,
+"nmae_DK2": 7.1,
+"skill_ifs": -18.67,
 "skill_energinet": 0.0,
-"imb_eur_mwh": 2.91,
+"imb_eur_mwh": 3.0,
 "wins": 2
 },
 "ifs": {
 "name": "ECMWF IFS",
-"nmae": 5.76,
-"nmae_DK1": 5.51,
-"nmae_DK2": 6.69,
+"nmae": 5.9,
+"nmae_DK1": 5.66,
+"nmae_DK2": 6.78,
 "skill_ifs": 0.0,
-"skill_energinet": 16.12,
-"imb_eur_mwh": 1.59,
+"skill_energinet": 15.73,
+"imb_eur_mwh": 1.67,
 "wins": 4
 }
 },
