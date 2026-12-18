@@ -1,7 +1,7 @@
 {
-"built_utc": "2026-12-18T12:10Z",
+"built_utc": "2026-12-18T13:08Z",
 "today": "2026-12-18",
-"now_utc": "2026-12-18T12:10Z",
+"now_utc": "2026-12-18T13:08Z",
 "days": [
 {
 "day": "2026-12-11",
@@ -92,11 +92,11 @@
 "kind": "live",
 "issued_utc": "2026-12-17T09:30:00Z",
 "hours": 24,
-"hours_scored": 13,
+"hours_scored": 14,
 "complete": false,
 "err": {
-"j4catdk": 3.41,
-"energinet": 4.5
+"j4catdk": 3.24,
+"energinet": 4.4
 }
 },
 {
@@ -1198,7 +1198,7 @@
 },
 {
 "t": "2026-12-18T12",
-"a": null,
+"a": 5465,
 "j": 5389,
 "e": 5245
 },
@@ -1621,7 +1621,7 @@
 {
 "day": "2026-10-25",
 "source": "aifs",
-"nmae": 8.693,
+"nmae": 8.692,
 "rank": 1,
 "kind": "replayed"
 },
@@ -1649,7 +1649,7 @@
 {
 "day": "2026-10-25",
 "source": "knmi",
-"nmae": 10.262,
+"nmae": 10.261,
 "rank": 5,
 "kind": "replayed"
 },
@@ -1670,7 +1670,7 @@
 {
 "day": "2026-10-25",
 "source": "icon",
-"nmae": 11.655,
+"nmae": 11.654,
 "rank": 8,
 "kind": "replayed"
 },
