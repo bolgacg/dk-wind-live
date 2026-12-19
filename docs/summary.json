@@ -50,7 +50,7 @@
 "2026-12-20": {
 "issued_utc": "2026-12-19T09:30:00Z",
 "sha256": "97b6e64ef7a8556836e391555b2cc87ee2016c726eb0bd2cf8aefc7810730b72",
-"held": true
+"held": false
 }
 }
 },
