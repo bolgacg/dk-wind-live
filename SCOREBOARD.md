@@ -1,26 +1,26 @@
 # Live scoreboard
 
-Updated 2026-12-20 06:30 UTC. Error = mean absolute error in MW, summed over DK1/DK2 offshore and
+Updated 2026-12-21 00:30 UTC. Error = mean absolute error in MW, summed over DK1/DK2 offshore and
 onshore wind. Lower is better. energinet_da is Energinet's own day-ahead forecast; energinet_da_debiased scales it
 by its actual/forecast ratio over the previous 60 days, the fair bar to beat.
 
-Days scored: 51
+Days scored: 52
 
 | source | mean error, MW |
 |---|---|
-| j4catdk | 456 |
-| aifs | 484 |
-| ifs | 495 |
-| icon_d2 | 537 |
-| icon | 538 |
-| harmonie | 561 |
-| knmi | 565 |
-| ukmo | 574 |
-| energinet_da_debiased | 583 |
-| gfs | 587 |
-| energinet_da | 1002 |
+| j4catdk | 452 |
+| aifs | 479 |
+| ifs | 491 |
+| icon_d2 | 532 |
+| icon | 533 |
+| harmonie | 555 |
+| knmi | 559 |
+| ukmo | 569 |
+| energinet_da_debiased | 580 |
+| gfs | 580 |
+| energinet_da | 990 |
 
-80% band, total Denmark: actual inside the band in 82% of 1200 scored hours (target 80%), mean width 1014 MW.
+80% band, total Denmark: actual inside the band in 82% of 1224 scored hours (target 80%), mean width 1006 MW.
 
 Per day:
 
@@ -77,3 +77,4 @@ Per day:
 | 2026-12-17 |   1269 |           1107 |                     952 |  1073 |        839 |    942 |       738 |   902 |      1012 |    804 |   1350 |
 | 2026-12-18 |    481 |           1429 |                     364 |   583 |        606 |    466 |       479 |   611 |       499 |    612 |    644 |
 | 2026-12-19 |    411 |           1440 |                     436 |   431 |        420 |    454 |       508 |   499 |       457 |    426 |    512 |
+| 2026-12-20 |    247 |            387 |                     411 |   260 |        229 |    279 |       279 |   289 |       248 |    271 |    328 |
