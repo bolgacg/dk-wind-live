@@ -7101,6 +7101,83 @@
 "mae": 0.6157,
 "rank": 11,
 "kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "dkcast",
+"mae": 0.2588,
+"rank": 1,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "public_avg",
+"mae": 0.2851,
+"rank": 2,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "icon_d2",
+"mae": 0.297,
+"rank": 3,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "metno_nordic",
+"mae": 0.3016,
+"rank": 4,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "icon_eu",
+"mae": 0.3788,
+"rank": 5,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "dmi_harmonie_arome_europe",
+"mae": 0.3852,
+"rank": 6,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "ecmwf_ifs025",
+"mae": 0.3947,
+"rank": 7,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "ecmwf_aifs025_single",
+"mae": 0.4237,
+"rank": 8,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "gfs_global",
+"mae": 0.5057,
+"rank": 9,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "knmi_harmonie_arome_europe",
+"mae": 0.605,
+"rank": 10,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "ukmo_global_deterministic_10km",
+"mae": 0.7794,
+"rank": 11,
+"kind": "live"
 }
 ],
 "live_from": "2026-10-31"
@@ -14207,6 +14284,83 @@
 "mae": 2.1453,
 "rank": 11,
 "kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "dmi_harmonie_arome_europe",
+"mae": 0.0206,
+"rank": 1,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "ecmwf_aifs025_single",
+"mae": 0.0206,
+"rank": 2,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "ecmwf_ifs025",
+"mae": 0.0206,
+"rank": 3,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "icon_d2",
+"mae": 0.0206,
+"rank": 4,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "metno_nordic",
+"mae": 0.149,
+"rank": 5,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "dkcast",
+"mae": 0.2426,
+"rank": 6,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "ukmo_global_deterministic_10km",
+"mae": 0.3243,
+"rank": 7,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "public_avg",
+"mae": 0.3397,
+"rank": 8,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "knmi_harmonie_arome_europe",
+"mae": 0.3623,
+"rank": 9,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "icon_eu",
+"mae": 0.6,
+"rank": 10,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "gfs_global",
+"mae": 1.5389,
+"rank": 11,
+"kind": "live"
 }
 ],
 "live_from": "2026-10-31"
@@ -21311,6 +21465,83 @@
 "day": "2026-12-21",
 "source": "ecmwf_ifs025",
 "mae": 0.0606,
+"rank": 11,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "ecmwf_aifs025_single",
+"mae": 0.0091,
+"rank": 1,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "dkcast",
+"mae": 0.0092,
+"rank": 2,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "ecmwf_ifs025",
+"mae": 0.0094,
+"rank": 3,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "public_avg",
+"mae": 0.0097,
+"rank": 4,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "ukmo_global_deterministic_10km",
+"mae": 0.0103,
+"rank": 5,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "icon_eu",
+"mae": 0.0106,
+"rank": 6,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "icon_d2",
+"mae": 0.0114,
+"rank": 7,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "gfs_global",
+"mae": 0.0118,
+"rank": 8,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "metno_nordic",
+"mae": 0.0137,
+"rank": 9,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "knmi_harmonie_arome_europe",
+"mae": 0.015,
+"rank": 10,
+"kind": "live"
+},
+{
+"day": "2026-12-22",
+"source": "dmi_harmonie_arome_europe",
+"mae": 0.0164,
 "rank": 11,
 "kind": "live"
 }
