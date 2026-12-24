@@ -36,7 +36,7 @@
 "note": "nMAE = mean absolute error of each area's hourly total as % of installed capacity"
 },
 "health": {
-"generated_utc": "2026-12-24T10:30Z",
+"generated_utc": "2026-12-24T13:23Z",
 "last_forecast_day": "2026-12-25",
 "last_forecast_issued_utc": "2026-12-24T09:30:00Z",
 "last_scored_day": "2026-12-23",
@@ -103,7 +103,7 @@
 "nmae_DK1": 5.27,
 "nmae_DK2": 6.08,
 "skill_ifs": 5.26,
-"skill_energinet": 20.65,
+"skill_energinet": 20.66,
 "imb_eur_mwh": 1.96,
 "wins": 20
 },
@@ -123,7 +123,7 @@
 "nmae_DK1": 5.43,
 "nmae_DK2": 6.67,
 "skill_ifs": 0.0,
-"skill_energinet": 16.25,
+"skill_energinet": 16.26,
 "imb_eur_mwh": 1.63,
 "wins": 5
 }
