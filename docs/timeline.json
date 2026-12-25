@@ -1265,145 +1265,145 @@
 {
 "t": "2026-12-25T23",
 "a": null,
-"j": null,
+"j": 3155,
 "e": null
 },
 {
 "t": "2026-12-26T00",
 "a": null,
-"j": null,
+"j": 3244,
 "e": null
 },
 {
 "t": "2026-12-26T01",
 "a": null,
-"j": null,
+"j": 3311,
 "e": null
 },
 {
 "t": "2026-12-26T02",
 "a": null,
-"j": null,
+"j": 3446,
 "e": null
 },
 {
 "t": "2026-12-26T03",
 "a": null,
-"j": null,
+"j": 3642,
 "e": null
 },
 {
 "t": "2026-12-26T04",
 "a": null,
-"j": null,
+"j": 3749,
 "e": null
 },
 {
 "t": "2026-12-26T05",
 "a": null,
-"j": null,
+"j": 3886,
 "e": null
 },
 {
 "t": "2026-12-26T06",
 "a": null,
-"j": null,
+"j": 4288,
 "e": null
 },
 {
 "t": "2026-12-26T07",
 "a": null,
-"j": null,
+"j": 4663,
 "e": null
 },
 {
 "t": "2026-12-26T08",
 "a": null,
-"j": null,
+"j": 5078,
 "e": null
 },
 {
 "t": "2026-12-26T09",
 "a": null,
-"j": null,
+"j": 5388,
 "e": null
 },
 {
 "t": "2026-12-26T10",
 "a": null,
-"j": null,
+"j": 5678,
 "e": null
 },
 {
 "t": "2026-12-26T11",
 "a": null,
-"j": null,
+"j": 5844,
 "e": null
 },
 {
 "t": "2026-12-26T12",
 "a": null,
-"j": null,
+"j": 6052,
 "e": null
 },
 {
 "t": "2026-12-26T13",
 "a": null,
-"j": null,
+"j": 6218,
 "e": null
 },
 {
 "t": "2026-12-26T14",
 "a": null,
-"j": null,
+"j": 6286,
 "e": null
 },
 {
 "t": "2026-12-26T15",
 "a": null,
-"j": null,
+"j": 6375,
 "e": null
 },
 {
 "t": "2026-12-26T16",
 "a": null,
-"j": null,
+"j": 6428,
 "e": null
 },
 {
 "t": "2026-12-26T17",
 "a": null,
-"j": null,
+"j": 6516,
 "e": null
 },
 {
 "t": "2026-12-26T18",
 "a": null,
-"j": null,
+"j": 6542,
 "e": null
 },
 {
 "t": "2026-12-26T19",
 "a": null,
-"j": null,
+"j": 6545,
 "e": null
 },
 {
 "t": "2026-12-26T20",
 "a": null,
-"j": null,
+"j": 6623,
 "e": null
 },
 {
 "t": "2026-12-26T21",
 "a": null,
-"j": null,
+"j": 6620,
 "e": null
 },
 {
 "t": "2026-12-26T22",
 "a": null,
-"j": null,
+"j": 6545,
 "e": null
 }
 ],
@@ -2051,8 +2051,6 @@
 "ukmo": "UK Met Office",
 "j4catdk": "J4catDK (my own model)"
 },
-"held_days": [
-"2026-12-26"
-],
+"held_days": [],
 "publish_after": "18:05"
 }
