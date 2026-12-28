@@ -36,21 +36,21 @@
 "note": "nMAE = mean absolute error of each area's hourly total as % of installed capacity"
 },
 "health": {
-"generated_utc": "2026-12-28T07:14Z",
-"last_forecast_day": "2026-12-28",
-"last_forecast_issued_utc": "2026-12-27T09:30:00Z",
+"generated_utc": "2026-12-28T09:31Z",
+"last_forecast_day": "2026-12-29",
+"last_forecast_issued_utc": "2026-12-28T09:30:00Z",
 "last_scored_day": "2026-12-27",
 "publish_after": "18:05",
 "forecasts": {
-"2026-12-27": {
-"issued_utc": "2026-12-26T09:30:00Z",
-"sha256": "855b043a3a713bb1df1b9bdb2e381c6ef26872204f9f12858827b9e3a91d244b",
-"held": false
-},
 "2026-12-28": {
 "issued_utc": "2026-12-27T09:30:00Z",
 "sha256": "106480112b2e099d4a4d33f799dbe56ed9cf32c2a83d15289b1fd1d3a62ca5b8",
 "held": false
+},
+"2026-12-29": {
+"issued_utc": "2026-12-28T09:30:00Z",
+"sha256": "f027e3056ebc9cfdd9bfcf44a17dc0bca7ed848b34f84d79d4d6196b21942848",
+"held": true
 }
 }
 },
