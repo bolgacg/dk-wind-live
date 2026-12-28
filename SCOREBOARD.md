@@ -1,26 +1,26 @@
 # Live scoreboard
 
-Updated 2026-12-27 07:19 UTC. Error = mean absolute error in MW, summed over DK1/DK2 offshore and
+Updated 2026-12-28 00:30 UTC. Error = mean absolute error in MW, summed over DK1/DK2 offshore and
 onshore wind. Lower is better. energinet_da is Energinet's own day-ahead forecast; energinet_da_debiased scales it
 by its actual/forecast ratio over the previous 60 days, the fair bar to beat.
 
-Days scored: 58
+Days scored: 59
 
 | source | mean error, MW |
 |---|---|
-| j4catdk | 447 |
-| aifs | 480 |
-| ifs | 488 |
-| icon | 535 |
-| icon_d2 | 543 |
-| knmi | 556 |
-| harmonie | 557 |
-| ukmo | 573 |
-| energinet_da_debiased | 584 |
-| gfs | 585 |
-| energinet_da | 1010 |
+| j4catdk | 454 |
+| aifs | 484 |
+| ifs | 493 |
+| icon | 541 |
+| icon_d2 | 548 |
+| knmi | 560 |
+| harmonie | 561 |
+| ukmo | 577 |
+| energinet_da_debiased | 588 |
+| gfs | 593 |
+| energinet_da | 1028 |
 
-80% band, total Denmark: actual inside the band in 82% of 1368 scored hours (target 80%), mean width 1019 MW.
+80% band, total Denmark: actual inside the band in 82% of 1392 scored hours (target 80%), mean width 1030 MW.
 
 Per day:
 
@@ -53,7 +53,7 @@ Per day:
 | 2026-11-23 |    452 |           1024 |                     478 |   943 |        568 |    456 |       402 |   628 |       485 |    550 |    778 |
 | 2026-11-24 |    183 |            234 |                     440 |   176 |        224 |    268 |       272 |   161 |       175 |    242 |    180 |
 | 2026-11-25 |    396 |            662 |                     334 |   341 |        414 |    346 |       365 |   361 |       331 |    400 |    335 |
-| 2026-11-26 |    463 |            341 |                     458 |   636 |        455 |    471 |       471 |   370 |       454 |    485 |    273 |
+| 2026-11-26 |    463 |            341 |                     457 |   636 |        455 |    471 |       471 |   370 |       454 |    485 |    273 |
 | 2026-11-27 |    635 |            896 |                     760 |   775 |        892 |    792 |       738 |   741 |       661 |    937 |    469 |
 | 2026-11-28 |    735 |           1733 |                     703 |   602 |        690 |    801 |       636 |   642 |       609 |    853 |    590 |
 | 2026-11-29 |    632 |           1794 |                     972 |   613 |        771 |    654 |       611 |   655 |       569 |    794 |    671 |
@@ -84,3 +84,4 @@ Per day:
 | 2026-12-24 |    665 |           1274 |                     726 |   987 |        762 |    440 |       969 |   740 |       571 |    764 |    659 |
 | 2026-12-25 |    469 |           1098 |                     582 |   439 |        589 |    531 |       487 |   386 |       329 |    526 |    645 |
 | 2026-12-26 |    457 |           2217 |                     859 |   636 |        607 |    439 |       456 |   647 |       526 |    544 |    646 |
+| 2026-12-27 |    725 |           2052 |                     843 |  1063 |        794 |    879 |       860 |   808 |       878 |    787 |    799 |
