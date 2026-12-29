@@ -7577,7 +7577,7 @@
 "nmae_DK1": 6.31,
 "nmae_DK2": 8.43,
 "skill_ifs": -12.39,
-"skill_energinet": 4.12,
+"skill_energinet": 4.13,
 "imb_eur_mwh": 1.89,
 "days": 59,
 "wins": 2,
@@ -12418,7 +12418,7 @@
 ]
 },
 "health": {
-"generated_utc": "2026-12-29T10:30Z",
+"generated_utc": "2026-12-29T14:08Z",
 "last_forecast_day": "2026-12-30",
 "last_forecast_issued_utc": "2026-12-29T09:30:00Z",
 "last_scored_day": "2026-12-28",
