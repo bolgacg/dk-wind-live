@@ -12432,7 +12432,7 @@
 "2026-12-30": {
 "issued_utc": "2026-12-29T09:30:00Z",
 "sha256": "747225306e0908b0bdfdff5a2bd69dbd34f25fff5e55e1f17f39cf11ae9a35c7",
-"held": true
+"held": false
 }
 }
 }
