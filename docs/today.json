@@ -1,79 +1,79 @@
 {
-"built_utc": "2026-12-31T05:08Z",
+"built_utc": "2026-12-31T07:08Z",
 "line_name": "J4catDK (my own model)",
 "day": "2026-12-31",
-"hours_measured": 6,
+"hours_measured": 8,
 "hours_total": 24,
-"through_utc": "2026-12-31T05:00Z",
+"through_utc": "2026-12-31T07:00Z",
 "ranking": [
 {
 "source": "energinet",
 "name": "Energinet (bias-corrected)",
-"nmae": 5.54,
-"acc": 77.14,
+"nmae": 5.1,
+"acc": 76.54,
 "rank": 1
-},
-{
-"source": "icon_d2",
-"name": "DWD ICON-D2",
-"nmae": 5.7,
-"acc": 79.3,
-"rank": 2
-},
-{
-"source": "icon",
-"name": "DWD ICON-EU",
-"nmae": 6.14,
-"acc": 76.28,
-"rank": 3
 },
 {
 "source": "gfs",
 "name": "NOAA GFS",
-"nmae": 6.24,
-"acc": 73.68,
+"nmae": 5.18,
+"acc": 78.12,
+"rank": 2
+},
+{
+"source": "icon_d2",
+"name": "DWD ICON-D2",
+"nmae": 5.45,
+"acc": 80.23,
+"rank": 3
+},
+{
+"source": "j4catdk",
+"name": "J4catDK (my own model)",
+"nmae": 6.08,
+"acc": 77.88,
 "rank": 4
 },
 {
-"source": "ifs",
-"name": "ECMWF IFS",
-"nmae": 6.6,
-"acc": 75.67,
+"source": "aifs",
+"name": "ECMWF AIFS (AI)",
+"nmae": 6.18,
+"acc": 76.92,
 "rank": 5
 },
 {
 "source": "ukmo",
 "name": "UK Met Office",
-"nmae": 6.91,
-"acc": 72.95,
+"nmae": 6.34,
+"acc": 75.81,
 "rank": 6
-},
-{
-"source": "j4catdk",
-"name": "J4catDK (my own model)",
-"nmae": 6.93,
-"acc": 74.6,
-"rank": 7
-},
-{
-"source": "aifs",
-"name": "ECMWF AIFS (AI)",
-"nmae": 7.12,
-"acc": 73.21,
-"rank": 8
 },
 {
 "source": "knmi",
 "name": "KNMI HARMONIE",
-"nmae": 8.1,
-"acc": 67.84,
+"nmae": 6.44,
+"acc": 74.84,
+"rank": 7
+},
+{
+"source": "icon",
+"name": "DWD ICON-EU",
+"nmae": 6.52,
+"acc": 75.58,
+"rank": 8
+},
+{
+"source": "ifs",
+"name": "ECMWF IFS",
+"nmae": 6.86,
+"acc": 74.88,
 "rank": 9
 },
 {
 "source": "harmonie",
 "name": "DMI HARMONIE",
-"nmae": 8.73,
-"acc": 65.87,
+"nmae": 6.96,
+"acc": 71.31,
 "rank": 10
 }
 ],
@@ -125,14 +125,14 @@
 "p": 2055,
 "lo": 1519,
 "hi": 2712,
-"a": null
+"a": 1951
 },
 {
 "t": "2026-12-31T06",
 "p": 2367,
 "lo": 1758,
 "hi": 2954,
-"a": null
+"a": 2345
 },
 {
 "t": "2026-12-31T07",
