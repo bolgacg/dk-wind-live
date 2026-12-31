@@ -1,6 +1,6 @@
 # Live scoreboard
 
-Updated 2026-12-31 00:30 UTC. Error = mean absolute error in MW, summed over DK1/DK2 offshore and
+Updated 2026-12-31 07:03 UTC. Error = mean absolute error in MW, summed over DK1/DK2 offshore and
 onshore wind. Lower is better. energinet_da is Energinet's own day-ahead forecast; energinet_da_debiased scales it
 by its actual/forecast ratio over the previous 60 days, the fair bar to beat.
 
@@ -80,7 +80,7 @@ Per day:
 | 2026-12-20 |    247 |            387 |                     411 |   260 |        229 |    279 |       279 |   289 |       248 |    271 |    328 |
 | 2026-12-21 |    388 |            458 |                     327 |   569 |        478 |    291 |       199 |   288 |       292 |    278 |    394 |
 | 2026-12-22 |    510 |            683 |                     555 |   508 |        520 |    513 |       494 |   335 |       329 |    568 |    339 |
-| 2026-12-23 |    422 |           1397 |                     651 |   612 |        457 |   1116 |      1174 |   373 |       353 |    481 |    972 |
+| 2026-12-23 |    422 |           1397 |                     650 |   612 |        457 |   1116 |      1174 |   373 |       353 |    481 |    972 |
 | 2026-12-24 |    665 |           1274 |                     726 |   987 |        762 |    440 |       969 |   740 |       571 |    764 |    659 |
 | 2026-12-25 |    469 |           1098 |                     582 |   439 |        589 |    531 |       487 |   386 |       329 |    526 |    645 |
 | 2026-12-26 |    457 |           2217 |                     859 |   636 |        607 |    439 |       456 |   647 |       526 |    544 |    646 |

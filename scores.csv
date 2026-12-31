@@ -1115,9 +1115,9 @@ day,zone,source,hours,actual_mwh,mae_mw,bias_mw,note
 2026-11-24,DK1_onshore,energinet_da,24,4010,47.8,29.6,energinet_da_fetched_at_scoring
 2026-11-24,DK2_offshore,energinet_da,24,3945,131.1,131.1,energinet_da_fetched_at_scoring
 2026-11-24,DK2_onshore,energinet_da,24,1210,7.0,1.5,energinet_da_fetched_at_scoring
-2026-11-24,DK1_offshore,energinet_da_debiased,24,5974,218.3,218.3,energinet_da_fetched_at_scoring
-2026-11-24,DK1_onshore,energinet_da_debiased,24,4010,81.8,74.0,energinet_da_fetched_at_scoring
-2026-11-24,DK2_offshore,energinet_da_debiased,24,3945,129.4,129.4,energinet_da_fetched_at_scoring
+2026-11-24,DK1_offshore,energinet_da_debiased,24,5974,218.6,218.6,energinet_da_fetched_at_scoring
+2026-11-24,DK1_onshore,energinet_da_debiased,24,4010,81.7,73.9,energinet_da_fetched_at_scoring
+2026-11-24,DK2_offshore,energinet_da_debiased,24,3945,129.6,129.6,energinet_da_fetched_at_scoring
 2026-11-24,DK2_onshore,energinet_da_debiased,24,1210,10.3,8.3,energinet_da_fetched_at_scoring
 2026-11-25,DK1_offshore,ifs,24,22735,150.8,-93.2,
 2026-11-25,DK1_onshore,ifs,24,14892,136.9,-135.3,
@@ -2391,10 +2391,10 @@ day,zone,source,hours,actual_mwh,mae_mw,bias_mw,note
 2026-12-23,DK1_onshore,energinet_da,24,26214,170.3,-143.7,energinet_da_fetched_at_scoring
 2026-12-23,DK2_offshore,energinet_da,24,11049,126.8,-84.4,energinet_da_fetched_at_scoring
 2026-12-23,DK2_onshore,energinet_da,24,4581,49.4,-41.3,energinet_da_fetched_at_scoring
-2026-12-23,DK1_offshore,energinet_da_debiased,24,41827,323.6,-291.3,energinet_da_fetched_at_scoring
-2026-12-23,DK1_onshore,energinet_da_debiased,24,26214,160.8,78.6,energinet_da_fetched_at_scoring
-2026-12-23,DK2_offshore,energinet_da_debiased,24,11049,131.9,-92.8,energinet_da_fetched_at_scoring
-2026-12-23,DK2_onshore,energinet_da_debiased,24,4581,35.0,-21.1,energinet_da_fetched_at_scoring
+2026-12-23,DK1_offshore,energinet_da_debiased,24,41827,322.4,-289.8,energinet_da_fetched_at_scoring
+2026-12-23,DK1_onshore,energinet_da_debiased,24,26214,160.6,78.1,energinet_da_fetched_at_scoring
+2026-12-23,DK2_offshore,energinet_da_debiased,24,11049,131.8,-92.5,energinet_da_fetched_at_scoring
+2026-12-23,DK2_onshore,energinet_da_debiased,24,4581,35.0,-21.0,energinet_da_fetched_at_scoring
 2026-12-24,DK1_offshore,ifs,24,35176,309.3,-54.3,
 2026-12-24,DK1_onshore,ifs,24,25810,223.7,64.0,
 2026-12-24,DK2_offshore,ifs,24,13846,139.6,95.3,
