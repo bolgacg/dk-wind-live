@@ -7577,7 +7577,7 @@
 "nmae_DK1": 6.4,
 "nmae_DK2": 8.44,
 "skill_ifs": -10.88,
-"skill_energinet": 3.03,
+"skill_energinet": 3.02,
 "imb_eur_mwh": 2.16,
 "days": 61,
 "wins": 2,
@@ -7633,7 +7633,7 @@
 "nmae_DK1": 7.01,
 "nmae_DK2": 8.26,
 "skill_ifs": -18.06,
-"skill_energinet": -3.25,
+"skill_energinet": -3.26,
 "imb_eur_mwh": 2.34,
 "days": 61,
 "wins": 6,
@@ -9690,8 +9690,8 @@
 {
 "day": "2026-11-24",
 "source": "energinet",
-"acc": 30.29,
-"nmae": 6.01,
+"acc": 30.22,
+"nmae": 6.02,
 "rank": 10,
 "no_forecast": false
 },
@@ -11978,8 +11978,8 @@
 {
 "day": "2026-12-23",
 "source": "energinet",
-"acc": 81.32,
-"nmae": 6.16,
+"acc": 81.36,
+"nmae": 6.15,
 "rank": 6,
 "no_forecast": false
 },
@@ -12578,7 +12578,7 @@
 ]
 },
 "health": {
-"generated_utc": "2026-12-31T10:30Z",
+"generated_utc": "2026-12-31T13:39Z",
 "last_forecast_day": "2027-01-01",
 "last_forecast_issued_utc": "2026-12-31T09:30:00Z",
 "last_scored_day": "2026-12-30",
