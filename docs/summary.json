@@ -50,7 +50,7 @@
 "2027-01-02": {
 "issued_utc": "2027-01-01T09:30:00Z",
 "sha256": "eaaff4f4d3e374d09608ddda8b50eca82bd1ef946d7e8c806688952fc65c1952",
-"held": true
+"held": false
 }
 }
 },
