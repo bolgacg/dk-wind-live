@@ -1,72 +1,72 @@
 {
-"built_utc": "2027-01-02T00:08Z",
+"built_utc": "2027-01-02T06:08Z",
 "line_name": "J4catDK (my own model)",
 "day": "2027-01-02",
-"hours_measured": 1,
+"hours_measured": 7,
 "hours_total": 24,
-"through_utc": "2027-01-02T00:00Z",
+"through_utc": "2027-01-02T06:00Z",
 "ranking": [
 {
 "source": "ifs",
 "name": "ECMWF IFS",
-"nmae": 3.79,
-"acc": 60.34,
+"nmae": 1.88,
+"acc": 68.44,
 "rank": 1
-},
-{
-"source": "icon_d2",
-"name": "DWD ICON-D2",
-"nmae": 3.97,
-"acc": 66.19,
-"rank": 2
 },
 {
 "source": "j4catdk",
 "name": "J4catDK (my own model)",
-"nmae": 4.09,
-"acc": 66.73,
-"rank": 3
-},
-{
-"source": "aifs",
-"name": "ECMWF AIFS (AI)",
-"nmae": 5.17,
-"acc": 57.88,
-"rank": 4
+"nmae": 1.93,
+"acc": 74.35,
+"rank": 2
 },
 {
 "source": "harmonie",
 "name": "DMI HARMONIE",
-"nmae": 5.28,
-"acc": 51.14,
-"rank": 5
-},
-{
-"source": "icon",
-"name": "DWD ICON-EU",
-"nmae": 6.55,
-"acc": 45.39,
-"rank": 6
-},
-{
-"source": "ukmo",
-"name": "UK Met Office",
-"nmae": 9.44,
-"acc": 16.79,
-"rank": 7
+"nmae": 3.55,
+"acc": 59.37,
+"rank": 3
 },
 {
 "source": "knmi",
 "name": "KNMI HARMONIE",
-"nmae": 9.75,
-"acc": 20.6,
+"nmae": 4.21,
+"acc": 52.14,
+"rank": 4
+},
+{
+"source": "aifs",
+"name": "ECMWF AIFS (AI)",
+"nmae": 4.26,
+"acc": 51.82,
+"rank": 5
+},
+{
+"source": "ukmo",
+"name": "UK Met Office",
+"nmae": 4.26,
+"acc": 48.72,
+"rank": 6
+},
+{
+"source": "icon_d2",
+"name": "DWD ICON-D2",
+"nmae": 4.6,
+"acc": 48.62,
+"rank": 7
+},
+{
+"source": "icon",
+"name": "DWD ICON-EU",
+"nmae": 4.96,
+"acc": 42.18,
 "rank": 8
 },
 {
 "source": "gfs",
 "name": "NOAA GFS",
-"nmae": 10.81,
-"acc": 11.98,
+"nmae": 6.06,
+"acc": 30.4,
 "rank": 9
 }
 ],
@@ -83,42 +83,42 @@
 "p": 732,
 "lo": 573,
 "hi": 1126,
-"a": null
+"a": 708
 },
 {
 "t": "2027-01-02T01",
 "p": 710,
 "lo": 570,
 "hi": 1063,
-"a": null
+"a": 660
 },
 {
 "t": "2027-01-02T02",
 "p": 663,
 "lo": 610,
 "hi": 1056,
-"a": null
+"a": 710
 },
 {
 "t": "2027-01-02T03",
 "p": 623,
 "lo": 541,
 "hi": 1073,
-"a": null
+"a": 701
 },
 {
 "t": "2027-01-02T04",
 "p": 522,
 "lo": 429,
 "hi": 1045,
-"a": null
+"a": 587
 },
 {
 "t": "2027-01-02T05",
 "p": 447,
 "lo": 318,
 "hi": 984,
-"a": null
+"a": 546
 },
 {
 "t": "2027-01-02T06",
